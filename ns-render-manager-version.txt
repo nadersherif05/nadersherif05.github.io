@@ -1,1 +1,1 @@
-1.2.2|https://sherifnader.gumroad.com/l/ns-render-manager
+1.3.0|https://sherifnader.gumroad.com/l/ns-render-manager
